@@ -1,0 +1,1202 @@
+[
+  {
+    "resource_id": "R1000",
+    "name": "David Kim",
+    "role": "Data Scientist",
+    "type": "Contract",
+    "location": "USA",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "Computer Vision",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Expert"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-19",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163189",
+    "updated_at": "2025-09-06T07:50:48.163193"
+  },
+  {
+    "resource_id": "R1001",
+    "name": "Henry Patel",
+    "role": "Full-Stack Developer",
+    "type": "Intern",
+    "location": "India",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "React",
+        "proficiency": "Beginner"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P108",
+        "allocation_percent": 50
+      }
+    ],
+    "availability_start_date": "2025-09-21",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163209",
+    "updated_at": "2025-09-06T07:50:48.163210"
+  },
+  {
+    "resource_id": "R1002",
+    "name": "Jack Wilson",
+    "role": "Data Scientist",
+    "type": "Intern",
+    "location": "Canada",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "SQL",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Python",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P103",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-12",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163225",
+    "updated_at": "2025-09-06T07:50:48.163227"
+  },
+  {
+    "resource_id": "R1003",
+    "name": "Alice Johnson",
+    "role": "Frontend Developer",
+    "type": "Intern",
+    "location": "USA",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "React",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P108",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-20",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163245",
+    "updated_at": "2025-09-06T07:50:48.163246"
+  },
+  {
+    "resource_id": "R1004",
+    "name": "Carol Lee",
+    "role": "Full-Stack Developer",
+    "type": "Intern",
+    "location": "USA",
+    "timezone": "GMT-8",
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "React",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 50
+      }
+    ],
+    "availability_start_date": "2025-10-04",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 40,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163275",
+    "updated_at": "2025-09-06T07:50:48.163276"
+  },
+  {
+    "resource_id": "R1005",
+    "name": "Isabel Gomez",
+    "role": "DevOps Engineer",
+    "type": "Contract",
+    "location": "India",
+    "timezone": "GMT-5",
+    "skills": [
+      {
+        "name": "Node.js",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P102",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-09",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163292",
+    "updated_at": "2025-09-06T07:50:48.163293"
+  },
+  {
+    "resource_id": "R1006",
+    "name": "Henry Patel",
+    "role": "Full-Stack Developer",
+    "type": "Contract",
+    "location": "USA",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "React",
+        "proficiency": "Expert"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-30",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163306",
+    "updated_at": "2025-09-06T07:50:48.163307"
+  },
+  {
+    "resource_id": "R1007",
+    "name": "Henry Patel",
+    "role": "Data Scientist",
+    "type": "Full-time",
+    "location": "UK",
+    "timezone": "GMT-8",
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "React",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P105",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-27",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163324",
+    "updated_at": "2025-09-06T07:50:48.163325"
+  },
+  {
+    "resource_id": "R1008",
+    "name": "Alice Johnson",
+    "role": "DevOps Engineer",
+    "type": "Full-time",
+    "location": "UK",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Python",
+        "proficiency": "Expert"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P109",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-13",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163350",
+    "updated_at": "2025-09-06T07:50:48.163351"
+  },
+  {
+    "resource_id": "R1009",
+    "name": "Jack Wilson",
+    "role": "Full-Stack Developer",
+    "type": "Intern",
+    "location": "India",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "TensorFlow",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "AWS",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Expert"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P103",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-10-01",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163365",
+    "updated_at": "2025-09-06T07:50:48.163366"
+  },
+  {
+    "resource_id": "R1010",
+    "name": "Carol Lee",
+    "role": "Data Scientist",
+    "type": "Contract",
+    "location": "Canada",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "Node.js",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "React",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "React",
+        "proficiency": "Beginner"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P109",
+        "allocation_percent": 50
+      }
+    ],
+    "availability_start_date": "2025-09-25",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163379",
+    "updated_at": "2025-09-06T07:50:48.163380"
+  },
+  {
+    "resource_id": "R1011",
+    "name": "Grace Liu",
+    "role": "Full-Stack Developer",
+    "type": "Intern",
+    "location": "Canada",
+    "timezone": "GMT-5",
+    "skills": [
+      {
+        "name": "TensorFlow",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P104",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-26",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163393",
+    "updated_at": "2025-09-06T07:50:48.163394"
+  },
+  {
+    "resource_id": "R1012",
+    "name": "David Kim",
+    "role": "AI Engineer",
+    "type": "Full-time",
+    "location": "Canada",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "React",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P109",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-10-04",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 50,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163406",
+    "updated_at": "2025-09-06T07:50:48.163407"
+  },
+  {
+    "resource_id": "R1013",
+    "name": "David Kim",
+    "role": "Frontend Developer",
+    "type": "Contract",
+    "location": "Germany",
+    "timezone": "GMT-5",
+    "skills": [
+      {
+        "name": "Kubernetes",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Beginner"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-10-04",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163423",
+    "updated_at": "2025-09-06T07:50:48.163424"
+  },
+  {
+    "resource_id": "R1014",
+    "name": "Alice Johnson",
+    "role": "Frontend Developer",
+    "type": "Contract",
+    "location": "UK",
+    "timezone": "GMT+1",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P109",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-11",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163436",
+    "updated_at": "2025-09-06T07:50:48.163437"
+  },
+  {
+    "resource_id": "R1015",
+    "name": "Henry Patel",
+    "role": "DevOps Engineer",
+    "type": "Full-time",
+    "location": "USA",
+    "timezone": "GMT+1",
+    "skills": [
+      {
+        "name": "Node.js",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "React",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P110",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-10-05",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163449",
+    "updated_at": "2025-09-06T07:50:48.163450"
+  },
+  {
+    "resource_id": "R1016",
+    "name": "Eva Zhang",
+    "role": "DevOps Engineer",
+    "type": "Full-time",
+    "location": "Canada",
+    "timezone": "GMT-5",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P105",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-24",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163463",
+    "updated_at": "2025-09-06T07:50:48.163465"
+  },
+  {
+    "resource_id": "R1017",
+    "name": "Frank Wright",
+    "role": "DevOps Engineer",
+    "type": "Intern",
+    "location": "Canada",
+    "timezone": "GMT+1",
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P103",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-10-01",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 40,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163477",
+    "updated_at": "2025-09-06T07:50:48.163478"
+  },
+  {
+    "resource_id": "R1018",
+    "name": "Henry Patel",
+    "role": "Data Scientist",
+    "type": "Full-time",
+    "location": "India",
+    "timezone": "GMT-5",
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "AWS",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-10-03",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163489",
+    "updated_at": "2025-09-06T07:50:48.163490"
+  },
+  {
+    "resource_id": "R1019",
+    "name": "Henry Patel",
+    "role": "AI Engineer",
+    "type": "Full-time",
+    "location": "UK",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "React",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Python",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P103",
+        "allocation_percent": 50
+      }
+    ],
+    "availability_start_date": "2025-09-09",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163501",
+    "updated_at": "2025-09-06T07:50:48.163502"
+  },
+  {
+    "resource_id": "R1020",
+    "name": "Alice Johnson",
+    "role": "AI Engineer",
+    "type": "Intern",
+    "location": "India",
+    "timezone": "GMT+1",
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "AWS",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P101",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-10-06",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 40,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163514",
+    "updated_at": "2025-09-06T07:50:48.163515"
+  },
+  {
+    "resource_id": "R1021",
+    "name": "David Kim",
+    "role": "Full-Stack Developer",
+    "type": "Contract",
+    "location": "Germany",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "Node.js",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "Python",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P101",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-23",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163527",
+    "updated_at": "2025-09-06T07:50:48.163528"
+  },
+  {
+    "resource_id": "R1022",
+    "name": "Henry Patel",
+    "role": "Full-Stack Developer",
+    "type": "Contract",
+    "location": "Germany",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "React",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "AWS",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-09",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163541",
+    "updated_at": "2025-09-06T07:50:48.163542"
+  },
+  {
+    "resource_id": "R1023",
+    "name": "David Kim",
+    "role": "Data Scientist",
+    "type": "Intern",
+    "location": "UK",
+    "timezone": "GMT+5:30",
+    "skills": [
+      {
+        "name": "Kubernetes",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Python",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P103",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-13",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163553",
+    "updated_at": "2025-09-06T07:50:48.163554"
+  },
+  {
+    "resource_id": "R1024",
+    "name": "Grace Liu",
+    "role": "Full-Stack Developer",
+    "type": "Full-time",
+    "location": "Canada",
+    "timezone": "GMT-8",
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "AWS",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "SQL",
+        "proficiency": "Intermediate"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P107",
+        "allocation_percent": 50
+      }
+    ],
+    "availability_start_date": "2025-09-16",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 40,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163565",
+    "updated_at": "2025-09-06T07:50:48.163566"
+  },
+  {
+    "resource_id": "R1025",
+    "name": "Carol Lee",
+    "role": "Data Scientist",
+    "type": "Full-time",
+    "location": "Canada",
+    "timezone": "GMT+0",
+    "skills": [
+      {
+        "name": "Kubernetes",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Beginner"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-20",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 40,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163577",
+    "updated_at": "2025-09-06T07:50:48.163578"
+  },
+  {
+    "resource_id": "R1026",
+    "name": "David Kim",
+    "role": "Data Scientist",
+    "type": "Intern",
+    "location": "Canada",
+    "timezone": "GMT+1",
+    "skills": [
+      {
+        "name": "Kubernetes",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "React",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P101",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-07",
+    "compliance": {
+      "nda_signed": true,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163589",
+    "updated_at": "2025-09-06T07:50:48.163590"
+  },
+  {
+    "resource_id": "R1027",
+    "name": "Eva Zhang",
+    "role": "Frontend Developer",
+    "type": "Intern",
+    "location": "India",
+    "timezone": "GMT+1",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Advanced"
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "Expert"
+      }
+    ],
+    "capacity_hours_per_week": 40,
+    "current_commitments": [
+      {
+        "project_id": "P108",
+        "allocation_percent": 75
+      }
+    ],
+    "availability_start_date": "2025-09-15",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": true
+    },
+    "cost_info": {
+      "hourly_rate": 60,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163601",
+    "updated_at": "2025-09-06T07:50:48.163603"
+  },
+  {
+    "resource_id": "R1028",
+    "name": "David Kim",
+    "role": "Frontend Developer",
+    "type": "Full-time",
+    "location": "India",
+    "timezone": "GMT-8",
+    "skills": [
+      {
+        "name": "React",
+        "proficiency": "Expert"
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Intermediate"
+      },
+      {
+        "name": "Python",
+        "proficiency": "Advanced"
+      }
+    ],
+    "capacity_hours_per_week": 30,
+    "current_commitments": [
+      {
+        "project_id": "P101",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-13",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163614",
+    "updated_at": "2025-09-06T07:50:48.163616"
+  },
+  {
+    "resource_id": "R1029",
+    "name": "Carol Lee",
+    "role": "DevOps Engineer",
+    "type": "Intern",
+    "location": "India",
+    "timezone": "GMT-8",
+    "skills": [
+      {
+        "name": "TensorFlow",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "Docker",
+        "proficiency": "Beginner"
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "Expert"
+      }
+    ],
+    "capacity_hours_per_week": 20,
+    "current_commitments": [
+      {
+        "project_id": "P106",
+        "allocation_percent": 25
+      }
+    ],
+    "availability_start_date": "2025-09-21",
+    "compliance": {
+      "nda_signed": false,
+      "geo_restricted": false
+    },
+    "cost_info": {
+      "hourly_rate": 30,
+      "currency": "USD"
+    },
+    "created_at": "2025-09-06T07:50:48.163627",
+    "updated_at": "2025-09-06T07:50:48.163628"
+  }
+]

@@ -1,0 +1,36 @@
+.home-page {
+  text-align: center;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.home-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08); /* Stronger initial shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smoother transition */
+  cursor: pointer;
+  border: 1px solid #e0e0e0; /* Subtle border */
+}
+
+.home-card:hover {
+  transform: translateY(-6px); /* More pronounced lift */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15); /* More pronounced shadow on hover */
+}
+
+.home-card h2 {
+  margin-bottom: 0.5rem;
+  color: #2c3e50; /* Darker, more professional heading color */
+  font-size: 1.3rem; /* Slightly larger heading */
+}
+
+.home-card p {
+  color: #7f8c8d; /* Softer grey for description */
+  font-size: 0.9rem; /* Slightly smaller description font */
+}
